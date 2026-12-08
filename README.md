@@ -2,6 +2,7 @@
 
 [![Lean 4](https://img.shields.io/badge/Lean-4.36.0_(Init--only)-blue)](https://lean-lang.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+[![unsolved-science PR #4723](https://img.shields.io/badge/unsolved--science-PR%20%234723-purple)](https://github.com/Okidoki9903/unsolved-science/pull/4723)
 
 Standalone pure Lean 4 (`v4.36.0`, `Init`-only, zero external imports, zero custom axioms) formalization resolving **Problem 13.6** (`source/main.tex`, Section 13.1, lines 1694–1698) of Boaz Tsaban, *Selection principles in mathematics: A milestone of open problems* (`arXiv:math/0312182v5`).
 
