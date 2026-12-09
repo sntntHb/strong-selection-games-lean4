@@ -1,0 +1,16 @@
+{
+  "title": "ZFC Resolution of Problem 13.6 in Tsaban's Selection Principles Milestone (arXiv:math/0312182v5)",
+  "description": "Standalone pure Lean 4 (v4.36.0, Init-only, zero external imports, zero custom axioms) formalization resolving Problem 13.6 (source/main.tex, Section 13.1, lines 1694–1698) of Boaz Tsaban, Selection principles in mathematics: A milestone of open problems (arXiv:math/0312182v5).",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Takeyama, Keito"
+    }
+  ],
+  "keywords": [
+    "Lean 4",
+    "formal verification",
+    "mathematics"
+  ]
+}
