@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this software or formalization, please cite it as below."
+title: "ZFC Resolution of Problem 13.6 in Tsaban's Selection Principles Milestone (arXiv:math/0312182v5)"
+authors:
+  - family-names: Takeyama
+    given-names: Keito
+repository-code: "https://github.com/sntntHb/strong-selection-games-lean4"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-09"
